@@ -27,6 +27,6 @@ Navo Studio is founded and led by **Navein Kulaendran**, a software developer wi
 
 ## 📬 Contact & Connect
 
-- **WhatsApp**: [+60 11-2061 6323](https://wa.me/601120616323?text=Hi%20Navein%2C%20I%20saw%20Navo%20Studio)
+- **WhatsApp**: [+60 18-972 5711](https://wa.me/60189725711?text=Hi%20Navein%2C%20I%20saw%20Navo%20Studio)
 - **Email**: [naveinthiran97@gmail.com](mailto:naveinthiran97@gmail.com)
 - **LinkedIn**: [Navein Kulaendran](https://www.linkedin.com/in/naveinthiran97)
